@@ -29,3 +29,7 @@ jupyter lab notebooks/wake.ipynb
 ~~~
 
 The ideal cylinder comes from [potential-flow](https://github.com/abhiyanpaudel/potential-flow). The viscous solver and its output are new. See the [source credits](notes/cylinder.md#references) for the textbook comparisons, numerical method and benchmark.
+
+## Use and attribution
+
+These examples are intended for education and numerical experimentation. The [MIT License](LICENSE) covers the original code, including notebook code cells. Original notes, notebook text, illustrations and simulation data by Abhiyan Paudel are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party material retains its original terms.
